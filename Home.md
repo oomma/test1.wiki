@@ -4,4 +4,4 @@ Welcome to --OomMa--
 
 [GooGle](https://google.com)
 
-[Snook](https://snook.com)
+[Snook](http://www.sanook.com/)
